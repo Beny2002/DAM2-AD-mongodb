@@ -2,8 +2,8 @@ services:
   mongo:
     image: ivancorrales/mongodb-dam2-ad-actividad_introduccion:latest
     platform: linux/arm64
-    container_name: mongo
+    container_name: mongo-erik
     ports:
-      - "27017:27017"
+      - "27018:27017"
     volumes:
-      - ./data:/data/db 
+      - ./data:/data/db
